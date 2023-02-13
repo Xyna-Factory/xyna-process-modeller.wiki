@@ -9,3 +9,6 @@ The Xyna Process Modeller is part of the [Xyna Modeller](https://github.com/GIP-
 
 ### Further Information
 * [Xyna Process Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Modeller)
+* [Modeling](https://github.com/GIP-SmartMercial/xyna/wiki/Modeling
+* [Workflow](https://github.com/GIP-SmartMercial/xyna/wiki/Workflow
+* [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Modeller
