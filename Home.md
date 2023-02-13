@@ -7,5 +7,5 @@ The Xyna Process Modeller is part of the [Xyna Modeller](https://github.com/GIP-
 
 ### Code Explanation
 
-### Wiki
+### Further Information
 * [Xyna Process Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Modeller)
