@@ -10,3 +10,4 @@ The Xyna Factory also supports a variety of plugins located in the [clusterprodi
 ### Code explanation
 
 ### Wiki
+* [Xyna Process Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Modeller)
