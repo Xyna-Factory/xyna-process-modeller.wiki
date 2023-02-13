@@ -1,6 +1,6 @@
 ## XYNA PROCESS MODELLER
 
-This repository contains all source files of the [Xyna Factory](https://github.com/GIP-SmartMercial/xyna-factory/tree/main/server).
+The repository contains all data of the [Xyna Process Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Modeller).
 
 ### Build
 To build the Factory itself or to build the Xyna Modeller, use the Ant scripts from the [installation](https://github.com/GIP-SmartMercial/xyna-factory/tree/main/installation/build) folder.
