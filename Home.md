@@ -6,14 +6,16 @@ The Xyna Process Modeller is the graphical [modeling](https://github.com/GIP-Sma
 The Xyna Process Modeller is part of the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna-modeller) repository and integrated into it as a submodule.
 
 ### Code Explanation
-* api: 
-* document:
-* locale: contains the translation files for German and English
-* misc:
-* modeller-settings-dialog:
-* navigation:
-* toolbar: 
-* xo: 
+| Folder | Explanation |
+| ------------- | ------------- |
+| api | | 
+| document |
+| locale | contains the translation files for German and English |
+| misc: | |
+| modeller-settings-dialog | |
+| navigation | |
+| toolbar | |
+| xo | | 
 
 ### Further Information
 * [Xyna Process Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Modeller)
