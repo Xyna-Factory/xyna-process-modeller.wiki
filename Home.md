@@ -15,7 +15,7 @@ The Xyna Process Modeller is part of the [Xyna Modeller](https://github.com/GIP-
 | modeller-settings-dialog | |
 | navigation | |
 | toolbar | |
-| xo | | 
+| xo | contains all data types required for the [Xyna Process Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Modeller) | 
 
 ### Further Information
 * [Xyna Process Modeller](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Modeller)
